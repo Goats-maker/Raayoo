@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="Application" package="crc643fb0a02b376ce0cc" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6431345fe65afe8d98.AvaloniaAndroidApplication_1" is_application="True" partial_assembly_qualified_name="Rayo.Android.Application, Rayo.Android" application_constructor="Application" />
+    <type name="MainActivity" package="crc643fb0a02b376ce0cc" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6431345fe65afe8d98.AvaloniaMainActivity" partial_assembly_qualified_name="Rayo.Android.MainActivity, Rayo.Android">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+  </jcw-types>
+  <acw-types partial-assembly-name="Rayo.Android" module-name="Rayo.Android.dll">
+    <type assembly-qualified-name="Rayo.Android.Application, Rayo.Android, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="rayo.android.Application" java-key="crc643fb0a02b376ce0cc.Application" managed-key="Rayo.Android.Application" partial-assembly-qualified-name="Rayo.Android.Application, Rayo.Android" />
+    <type assembly-qualified-name="Rayo.Android.MainActivity, Rayo.Android, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="rayo.android.MainActivity" java-key="crc643fb0a02b376ce0cc.MainActivity" managed-key="Rayo.Android.MainActivity" partial-assembly-qualified-name="Rayo.Android.MainActivity, Rayo.Android" />
+  </acw-types>
+</api>

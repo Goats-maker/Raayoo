@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="Rayo.Android/Rayo.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Rayo.Browser/Rayo.Browser.csproj" />
+  <Project Path="Rayo.Desktop/Rayo.Desktop.csproj" />
+  <Project Path="Rayo.iOS/Rayo.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Rayo/Rayo.csproj" />
+</Solution>

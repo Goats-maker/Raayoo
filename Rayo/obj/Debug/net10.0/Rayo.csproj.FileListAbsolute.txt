@@ -1,0 +1,14 @@
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\bin\Debug\net10.0\Rayo.deps.json
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\bin\Debug\net10.0\Rayo.dll
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\bin\Debug\net10.0\Rayo.pdb
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Rayo.csproj.AssemblyReference.cache
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Avalonia\Resources.Inputs.cache
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Avalonia\resources
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Rayo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Rayo.AssemblyInfoInputs.cache
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Rayo.AssemblyInfo.cs
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Rayo.csproj.CoreCompileInputs.cache
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Rayo.dll
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\refint\Rayo.dll
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\Rayo.pdb
+C:\Users\cjfac\Downloads\Rayo-main\Rayo\obj\Debug\net10.0\ref\Rayo.dll

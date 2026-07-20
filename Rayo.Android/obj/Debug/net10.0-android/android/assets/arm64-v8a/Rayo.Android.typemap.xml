@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Rayo.Android" mvid="1689a1ca431745969313531865bbb180">
+  <java-to-managed>
+    <entry java-name="crc643fb0a02b376ce0cc/Application" managed-name="Rayo.Android.Application, Rayo.Android" managed-type-token-id="33554435" />
+    <entry java-name="crc643fb0a02b376ce0cc/MainActivity" managed-name="Rayo.Android.MainActivity, Rayo.Android" managed-type-token-id="33554436" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc643fb0a02b376ce0cc/Application" managed-name="Rayo.Android.Application, Rayo.Android" managed-type-token-id="33554435" />
+    <entry java-name="crc643fb0a02b376ce0cc/MainActivity" managed-name="Rayo.Android.MainActivity, Rayo.Android" managed-type-token-id="33554436" />
+  </managed-to-java>
+</api>

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "eG3Z6z4wrbc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cjfac\\Downloads\\Rayo-main\\Rayo.iOS\\Rayo.iOS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia\\12.0.4\\avalonia.12.0.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia.buildservices\\11.3.2\\avalonia.buildservices.11.3.2.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia.fonts.inter\\12.0.4\\avalonia.fonts.inter.12.0.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia.harfbuzz\\12.0.4\\avalonia.harfbuzz.12.0.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia.ios\\12.0.4\\avalonia.ios.12.0.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia.remote.protocol\\12.0.4\\avalonia.remote.protocol.12.0.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia.skia\\12.0.4\\avalonia.skia.12.0.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avalonia.themes.fluent\\12.0.4\\avalonia.themes.fluent.12.0.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\avaloniaui.diagnosticssupport\\2.2.1\\avaloniaui.diagnosticssupport.2.2.1.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\harfbuzzsharp\\8.3.1.3\\harfbuzzsharp.8.3.1.3.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\harfbuzzsharp.nativeassets.ios\\8.3.1.3\\harfbuzzsharp.nativeassets.ios.8.3.1.3.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\harfbuzzsharp.nativeassets.linux\\8.3.1.3\\harfbuzzsharp.nativeassets.linux.8.3.1.3.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\harfbuzzsharp.nativeassets.webassembly\\8.3.1.3\\harfbuzzsharp.nativeassets.webassembly.8.3.1.3.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\microcom.runtime\\0.11.4\\microcom.runtime.0.11.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\microsoft.io.recyclablememorystream\\3.0.1\\microsoft.io.recyclablememorystream.3.0.1.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.10\\microsoft.net.illink.tasks.10.0.10.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\skiasharp\\3.119.4\\skiasharp.3.119.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\skiasharp.nativeassets.ios\\3.119.4\\skiasharp.nativeassets.ios.3.119.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\skiasharp.nativeassets.linux\\3.119.4\\skiasharp.nativeassets.linux.3.119.4.nupkg.sha512",
+    "C:\\Users\\cjfac\\.nuget\\packages\\skiasharp.nativeassets.webassembly\\3.119.4\\skiasharp.nativeassets.webassembly.3.119.4.nupkg.sha512"
+  ],
+  "logs": []
+}
